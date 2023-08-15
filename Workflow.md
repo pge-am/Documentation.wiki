@@ -1,7 +1,7 @@
 # Visão Geral
 1. [Branches nomenclatura](#Branches-nomenclatura-Title)
 2. [Workflow](#Workflow-subtitle-1)
-3. [Release versões](#Release-versões-subtitle-2)
+3. [Versões da release](#Release-versões-subtitle-2)
 4. [Aplicando regras no projeto](#Release-versões-subtitle-3)
 
 # Branches nomenclatura
@@ -21,9 +21,11 @@ O workflow está representado na imagem a seguir:
 
 Ao serem criados os pull requests(PRs) das branches **feature** e **bugfix** é preciso uma aprovação de outros desenvolvedores para elas serem mergeadas na branch `main`. O mesmo vale para a branch **hotfix** que será mergeada na branch `release`.   
 
-# Release versões
-A cada versão criada da release, deve-se adicionar uma tag com a versão.<br>
-![image](https://github.com/pge-am/Documentation/assets/142230044/cc4f2b64-cd2c-40ba-a074-d392c8b15bce)
+# Versões da release
+* A cada versão criada da release, deve-se adicionar uma tag com a versão.<br>
+![image](https://github.com/pge-am/Documentation/assets/142230044/91a98680-ecca-444a-a45a-4bbf07e21034)<br>
+* Para aplicar a tag siga o seguinte passo:<br>
+![image](https://github.com/pge-am/Documentation/assets/142230044/cc4f2b64-cd2c-40ba-a074-d392c8b15bce)<br>
 
 
 # Aplicando regras no projeto
