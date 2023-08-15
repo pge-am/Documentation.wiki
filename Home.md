@@ -1,8 +1,8 @@
 # Visão Geral
-1. [Branches nomenclatura](#Branches-nomenclatura)
-2. [Workflow](#Workflow)
-3. [Release versões](#Release-versões)
-4. [Aplicando regras no projeto](#Release-versões)
+1. [Branches nomenclatura](#Branches-nomenclatura-Title)
+2. [Workflow](#Workflow-Title)
+3. [Release versões](#Release-versões-Title)
+4. [Aplicando regras no projeto](#Release-versões-Title)
 
 # Branches nomenclatura
 
