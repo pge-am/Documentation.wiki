@@ -7,7 +7,8 @@
 # Branches nomenclatura
 
 A nomenclatura das branches utilizadas estão representadas na imagem abaixo:
-![image](https://github.com/pge-am/Documentation/assets/142230044/34241c3e-99aa-422a-809e-d933f62f244d)
+![image](https://github.com/pge-am/Documentation/assets/142230044/f43ee76f-2038-4f60-b30b-936fab1c9c01)
+
 
 `release`: versão de entrega do projeto <br>
 `main`: branch estável do projeto <br>
