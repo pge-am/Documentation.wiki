@@ -22,7 +22,7 @@ O workflow está representado na imagem a seguir:
 Ao serem criados os pull requests(PRs) das branches **feature** e **bugfix** é preciso uma aprovação de outros desenvolvedores para elas serem mergeadas na branch `main`. O mesmo vale para a branch **hotfix** que será mergeada na branch `release`.   
 
 # Release versões
-
+A cada versão criada da release, deve-se adicionar uma tag com a versão.
 
 # Aplicando regras no projeto
 Deve-se aplicar as seguintes regras para as branches `main` e `release`: <br>
