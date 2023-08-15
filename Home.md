@@ -1,9 +1,8 @@
-
 # Visão Geral
 1. [Branches nomenclatura](#Branches-nomenclatura)
 2. [Workflow](#Workflow)
 3. [Release versões](#Release-versões)
-3. [Aplicando regras no projeto](#Release-versões)
+4. [Aplicando regras no projeto](#Release-versões)
 
 # Branches nomenclatura
 
@@ -22,9 +21,13 @@ O workflow está representado na imagem a seguir:
 
 Ao serem criados os pull requests(PRs) das branches **feature** e **bugfix** é preciso uma aprovação de outros desenvolvedores para elas serem mergeadas na branch `main`. O mesmo vale para a branch **hotfix** que será mergeada na branch `release`.   
 
+# Release versões
+
+
 # Aplicando regras no projeto
-Deve-se aplicar as seguintes regras para as branches `main` e `release`:
-1. Siga os passos **Settings** > **Branches** > **Add branch protection rule**
-![image](https://github.com/pge-am/Documentation/assets/142230044/3c45db60-e4dd-4ec0-86d0-68ee18071fc4)
-2. Para controle das branches, principalmente da release, adicione a seguinte regra 
+Deve-se aplicar as seguintes regras para as branches `main` e `release`: <br>
+1. Siga os passos **Settings** > **Branches** > **Add branch protection rule**<br>
+![image](https://github.com/pge-am/Documentation/assets/142230044/3c45db60-e4dd-4ec0-86d0-68ee18071fc4)<br>
+2. Para controle das branches, principalmente da release, adicione a seguinte regra<br>
+![image](https://github.com/pge-am/Documentation/assets/142230044/724fad45-fb41-485e-8c76-d7901043e583)<br>
 
