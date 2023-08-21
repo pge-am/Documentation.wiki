@@ -63,13 +63,13 @@ Sempre busque documentar o projeto, descrevendo a especificação necessárias d
 
 # Complexidade de código
 
-1.Preferir funções menores
+1.Preferira funções menores
 
  - Para cada função, identifique sua principal responsabilidade. Extraia o que sobra para suas próprias funções e módulos. Fazer isso também facilita a reutilização do código.
 
-2.Reduzir o número de estruturas de decisão
+2.Reduza o número de estruturas de decisão
 
- - Optar sempre por soluções mais simples, evitando complexidade de código.
+ - Opte sempre por soluções mais simples, evitando complexidade de código.
 
 3.Código duplicado e reuso de código
  
