@@ -22,11 +22,11 @@ else JOptionPane.showMessageDialog(null,"Valor="+valor);
 
 Opte por:
 
-   package br.com.javamagazine;
+    package br.com.javamagazine;
 
-  import javax.swing.JOptionPane;
+    import javax.swing.JOptionPane;
 
-  class Vendas implements InterfaceVendas {
+    class Vendas implements InterfaceVendas {
 
     public String nomeCliente;
     protected String descProduto;
@@ -44,4 +44,4 @@ Opte por:
         JOptionPane.showMessageDialog(null,"Valor="+valor);
     }
 
-  }
+   }
