@@ -22,7 +22,7 @@ else JOptionPane.showMessageDialog(null,"Valor="+valor);
 
 Opte por:
 
-`package br.com.javamagazine;
+ package br.com.javamagazine;
 
   import javax.swing.JOptionPane;
 
@@ -44,4 +44,4 @@ Opte por:
         JOptionPane.showMessageDialog(null,"Valor="+valor);
     }
 
-  }`
+  }
