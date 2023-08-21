@@ -2,7 +2,7 @@
 
 Para um código mais legível, com objetivo de facilitar a compreensão do código
 
-Em vez de:
+Ao invés de:
 
     package br.com.javamagazine;
     class Vendas implements InterfaceVendas{
@@ -20,7 +20,7 @@ Em vez de:
     }
     }
 
-Opte por:
+Prefira:
 
     package br.com.javamagazine;
 
