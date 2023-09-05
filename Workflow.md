@@ -14,6 +14,9 @@ A nomenclatura das branches utilizadas estão representadas na imagem abaixo:
 `main`: branch estável do projeto <br>
 `feature`: utilizada para o desenvolvimento de funcionalidades. Ex: *feature/create_pge_home* <br>
 `bugfix`: utilizada para correção de erros referentes ao projeto. Ex: *bugfix/adjust_error_color* <br>
+`refactor`: alteração que não corrige bugs ou adiciona novas funcionalidades. Ex: *refactor/break_down_bloated_function* <br>
+`update`: alteração em arquivos ou linhas de código que não afetam o código-fonte, como documentação ou comentários. Ex: *update/add_gifs_to_readme* <br>
+`test`: adição de casos de teste. Ex: *test/incomplete_form_submission* <br>
 `hotfix`: utilizada para ajustes em produção. Ex: *hotfix/missing_register_message* <br>
 
 # Workflow
